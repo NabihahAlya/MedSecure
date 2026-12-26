@@ -1,6 +1,6 @@
 <<<<<<< HEAD
 # MedSecure-XR
-
+Project ini untuk demo tugas matakuliah kriptografi dan keamanan data.
 Pengamanan citra rontgen dada dengan **watermarking fragile di RONI** + **kriptografi**
 (AES-256-GCM untuk EPR, HMAC-SHA256 per blok, tanda tangan Ed25519, AES-256-SIV untuk citra).
 
